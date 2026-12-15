@@ -28,6 +28,17 @@ Danach steht „Kleine Farm“ im Anwendungsmenü. Entfernen: `~/.local/share/kl
 Beim Start schaut das Spiel nach, ob es eine neue Version gibt, lädt sie (nur ein paar MB) und startet neu.
 Im Hauptmenü des Spiels steht unter dem Titel die Version. Ohne Internet startet das Spiel einfach mit der vorhandenen Version.
 
+**Update klappt nicht?** Unter der Version steht im Hauptmenü, woran es liegt (ab Version 0.62):
+
+- *keine Verbindung zu GitHub – blockiert eine Firewall oder ein Virenscanner …?* → in Windows-Sicherheit bzw. im
+  Virenscanner `kleineFarm.exe` erlauben (unter *Viren- & Bedrohungsschutz → Schutzverlauf* „Zulassen“ wählen)
+- *sichere Verbindung gestört* → meist der Web-Schutz eines Virenscanners, dort das Spiel als Ausnahme eintragen
+- *zu viele Anfragen* → in einer Stunde noch einmal starten
+- *während des Ladens* im Hauptmenü bleiben, bis das Spiel neu startet
+
+Mit **Nochmal nach Updates suchen** lässt es sich gleich wieder versuchen. Ältere Versionen (vor 0.62) zeigen nur
+„keine Verbindung zur Update-Prüfung“ – dann einfach einmal die neue Version installieren.
+
 Spielstände bleiben bei Updates und beim Neuinstallieren erhalten. Sie liegen hier:
 
 - Windows: `%APPDATA%\Godot\app_userdata\kleineFarm\saves`
